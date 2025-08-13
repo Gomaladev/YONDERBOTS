@@ -1,0 +1,6 @@
+l1 = list(map(int, input().split()))
+l2 = list(map(int, input().split())) 
+l1.sort()
+l2.sort()
+l1.extend(l2)
+print(list(set(l1)))
